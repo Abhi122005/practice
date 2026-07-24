@@ -1,0 +1,62 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap");
+
+body {
+    margin: 0;
+    font-family: "Roboto", sans-serif;
+}
+
+.background-container {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #dff4ff 0%, #a9d8ff 100%);
+}
+
+.email-container {
+    width: 100%;
+    max-width: 1100px;
+}
+
+.card {
+    overflow: hidden;
+}
+
+.hero-image {
+    object-fit: cover;
+    height: 100%;
+    min-height: 260px;
+}
+
+.body-container {
+    background-color: white;
+}
+
+.label {
+    color: #6c757d;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    margin-bottom: 0.4rem;
+}
+
+.input {
+    border-radius: 8px;
+    border: 1px solid #ced4da;
+    min-height: 44px;
+}
+
+.input:focus {
+    border-color: #80bdff;
+    box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.15);
+}
+
+.btn-primary {
+    min-width: 140px;
+}
+
+@media (max-width: 767.98px) {
+    .body-container {
+        padding: 1.5rem !important;
+    }
+
+    .hero-image {
+        min-height: 220px;
+    }
+}
