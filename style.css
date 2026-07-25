@@ -1,62 +1,22 @@
-@import url("https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap");
-
-body {
-    margin: 0;
-    font-family: "Roboto", sans-serif;
-}
-
-.background-container {
+@import url("https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap");
+.background-container{
+    background:linear-gradient(to bottom,#f78da7 0%,#a272d4 60%,#6366f1 100%);
     min-height: 100vh;
-    background: linear-gradient(135deg, #dff4ff 0%, #a9d8ff 100%);
 }
-
-.email-container {
-    width: 100%;
-    max-width: 1100px;
-}
-
-.card {
-    overflow: hidden;
-}
-
-.hero-image {
-    object-fit: cover;
-    height: 100%;
-    min-height: 260px;
-}
-
-.body-container {
-    background-color: white;
-}
-
-.label {
-    color: #6c757d;
+.head{
+    color: white;
+    font-size: 40px;
+    font-family: Roboto;
     font-weight: 700;
-    letter-spacing: 0.08em;
-    margin-bottom: 0.4rem;
+    
 }
-
-.input {
-    border-radius: 8px;
-    border: 1px solid #ced4da;
-    min-height: 44px;
+.field{
+    width: 70%;
+    height: 40px;
+    border-radius: 7px;
+    border-width: 0;
 }
-
-.input:focus {
-    border-color: #80bdff;
-    box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.15);
-}
-
-.btn-primary {
-    min-width: 140px;
-}
-
-@media (max-width: 767.98px) {
-    .body-container {
-        padding: 1.5rem !important;
-    }
-
-    .hero-image {
-        min-height: 220px;
-    }
+.field:focus{
+    border: 2px solid lightblue;
+    outline: none;
 }

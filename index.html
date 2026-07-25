@@ -1,52 +1,31 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Responsive Subscribe Form</title>
     <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" integrity="sha384-JcKb8q3iqJ61gNV9KGb8thSsNjpSL0n8PARn9HuZOnIxN0hoP+VmmDGMN5t9UJ0Z" crossorigin="anonymous" />
     <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
     <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js" integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN" crossorigin="anonymous"></script>
     <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js" integrity="sha384-B4gt1jrGC7Jh4AgTPSdUtOBvfO8shuf57BaghqFfPlYxofvL8/KUEfYiJOMMV+rV" crossorigin="anonymous"></script>
     <link rel="stylesheet" href="style.css" />
-    <script src="script.js" defer></script>
+    <script src="script.js"></script>
 </head>
 
 <body>
-    <div class="background-container d-flex align-items-center justify-content-center py-4 py-md-5">
-        <div class="email-container container">
-            <div class="row justify-content-center">
-                <div class="col-12 col-md-10 col-lg-8">
-                    <div class="card shadow border-0 rounded">
-                        <div class="row no-gutters align-items-center">
-                            <div class="col-12 col-md-5">
-                                <img src="https://d2clawv67efefq.cloudfront.net/ccbp-dynamic-webapps/subscribe-to-us-img.png" class="img-fluid w-100 hero-image" alt="Subscribe illustration" />
-                            </div>
-                            <div class="col-12 col-md-7">
-                                <div class="body-container p-4 p-md-5">
-                                    <h2 class="text-center text-md-left mb-3">Stay Updated</h2>
-                                    <p class="text-muted text-center text-md-left mb-4">Subscribe to receive the latest updates and exclusive offers.</p>
-                                    <form id="subscribeForm">
-                                        <div class="form-group">
-                                            <label for="name" class="label">NAME</label>
-                                            <input type="text" id="name" class="form-control input" />
-                                            <p id="nameErrMsg" class="text-danger small mt-1"></p>
-                                        </div>
-                                        <div class="form-group">
-                                            <label for="email" class="label">EMAIL</label>
-                                            <input type="text" id="email" class="form-control input" />
-                                            <p id="emailErrMsg" class="text-danger small mt-1"></p>
-                                        </div>
-                                        <div class="d-flex justify-content-center justify-content-md-start mt-4">
-                                            <button type="submit" class="btn btn-primary px-4">Subscribe</button>
-                                        </div>
-                                    </form>
-                                </div>
-                            </div>
-                        </div>
+    <div class="background-container container">
+        <div class="row justify-content-center align-items-center">
+            <div class="d-flex flex-column col-12 col-md-8 col-lg-6 mx-auto">
+                <h1 class='head pl-5 pt-5'>Update Password</h1>
+                <form id="updatePasswordForm" class="pt-5 d-flex flex-column">
+                    <label for="newPassword" class='pl-5 text-white'>NEW PASSWORD</label>
+                    <input placeholder="Create new password" id='newPassword' type='password' class='ml-5 field'/>
+                    <p id='newPasswordErrMsg' class="pl-5"></p>
+                    <label for="newPassword" class='pl-5 pt-4 text-white'>CONFIRM PASSWORD</label>
+                    <input id='confirmPassword' type='password' class='ml-5 field p-1' placeholder="Confirm Password"/>
+                    <p id='confirmPasswordErrMsg' class="pl-5"></p>
+                    <div class="pt-3 d-flex justify-content-center">
+                        <button id="updateBtn" class="btn btn-primary">Update</button>
                     </div>
-                </div>
+                </form>
             </div>
         </div>
     </div>

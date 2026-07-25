@@ -1,32 +1,35 @@
-let subscribeForm = document.getElementById('subscribeForm');
-let namel = document.getElementById('name');
-let email = document.getElementById('email');
-let nameErrMsg = document.getElementById('nameErrMsg');
-let emailErrMsg = document.getElementById('emailErrMsg');
-
-namel.addEventListener("blur", function() {
-    if (namel.value.trim() === "") {
-        nameErrMsg.textContent = "Required*";
+let updatePasswordForm=document.getElementById('updatePasswordForm');
+let newPassword=document.getElementById('newPassword');
+let confirmPassword=document.getElementById('confirmPassword');
+let newPasswordErrMsg=document.getElementById('newPasswordErrMsg');
+let confirmPasswordErrMsg=document.getElementById('confirmPasswordErrMsg');
+let updateBtn=document.getElementById('updateBtn');
+newPasswordErrMsg.style.color = "red";
+confirmPasswordErrMsg.style.color = "red";
+function validateNewPassword() {
+    if (newPassword.value.trim() === "") {
+        newPasswordErrMsg.textContent = "Required*";
     } else {
-        nameErrMsg.textContent = "";
-
+        newPasswordErrMsg.textContent = "";
     }
-});
-email.addEventListener("blur", function() {
-    if (email.value.trim() === "") {
-        emailErrMsg.textContent = "Required*";
+}
 
+function validateConfirmPassword() {
+    if (confirmPassword.value.trim() === "") {
+        confirmPasswordErrMsg.textContent = "Required*";
     } else {
-        emailErrMsg.textContent = "";
+        confirmPasswordErrMsg.textContent = "";
     }
-});
+}
 
-subscribeForm.addEventListener("submit", function() {
+// Blur Events
+newPassword.addEventListener("blur", validateNewPassword);
+confirmPassword.addEventListener("blur", validateConfirmPassword);
+
+// Submit Event
+updatePasswordForm.addEventListener("submit", function (event) {
     event.preventDefault();
-    if (namel.value.trim() === "") {
-        nameErrMsg.textContent = "Required*";
-    }
-    if (email.value.trim() === "") {
-        emailErrMsg.textContent = "Required*";
-    }
+
+    validateNewPassword();
+    validateConfirmPassword();
 });
