@@ -1,0 +1,30 @@
+@import url("https://fonts.googleapis.com/css2?family=Bree+Serif&family=Monoton&family=Open+Sans:wght@400;700&family=Playfair+Display+SC:wght@400;700&family=Playfair+Display:wght@400;700&family=Roboto:wght@400;700&family=Source+Sans+Pro:wght@400;700&family=Work+Sans:wght@400;700&display=swap");
+
+.background-container {
+    background-color: #fd7477;
+    min-height: 100vh;
+    align-items: center;
+    padding: 30px 15px;
+}
+
+.head {
+    color: white;
+    font-family: Roboto;
+    font-size: 40px;
+    font-weight: 700;
+}
+
+.question-container {
+    background-color: white;
+    padding: 20px;
+    font-family: Bree Serif;
+    width: 100%;
+    max-width: 500px;
+    margin: auto;
+    border-radius: 20px;
+}
+
+.question {
+    font-size: 30px;
+    padding-bottom: 20px;
+}

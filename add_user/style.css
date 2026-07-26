@@ -1,22 +1,25 @@
 @import url("https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap");
-.background-container{
-    background:linear-gradient(to bottom,#f78da7 0%,#a272d4 60%,#6366f1 100%);
+
+.background-container {
+    background-color: white;
     min-height: 100vh;
-}
-.head{
-    color: white;
-    font-size: 40px;
     font-family: Roboto;
-    font-weight: 700;
-    
+
 }
-.field{
+
+.head {
+    font-size: 40px;
+    padding: 30px 15px;
+}
+
+.input {
     width: 70%;
-    height: 40px;
-    border-radius: 7px;
-    border-width: 0;
+    height: 35px;
+    border-radius: 5px;
+    border-color: lightgrey;
 }
-.field:focus{
-    border: 2px solid lightblue;
+
+.input:focus {
+    border-color: lightblue;
     outline: none;
 }
